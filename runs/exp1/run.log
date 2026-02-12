@@ -1,0 +1,9 @@
+2025-09-08 17:07:27 | INFO | single_run | Args: Args(data_dir=WindowsPath('data'), work_dir=WindowsPath('runs/exp1'), download=True, sample_rate=16000, seed=42, test_size=0.2, val_size=0.1, augment=True)
+2025-09-08 17:07:28 | INFO | single_run | Created synthetic dataset with 24 samples per class at data
+2025-09-08 17:10:01 | INFO | single_run | Best model: rf (CV F1=1.000)
+2025-09-08 17:10:01 | INFO | single_run | Test: acc=1.000 prec=1.000 rec=1.000 f1=1.000 auc=1.000
+2025-09-08 17:10:50 | INFO | single_run | Saved best model to runs\exp1\best_model.joblib
+2025-09-08 17:11:31 | INFO | single_run | Args: Args(data_dir=WindowsPath('data'), work_dir=WindowsPath('runs/exp1'), download=True, sample_rate=16000, seed=42, test_size=0.2, val_size=0.1, augment=True)
+2025-09-08 17:11:49 | INFO | single_run | Best model: rf (CV F1=1.000)
+2025-09-08 17:11:49 | INFO | single_run | Test: acc=1.000 prec=1.000 rec=1.000 f1=1.000 auc=1.000
+2025-09-08 17:12:04 | INFO | single_run | Saved best model to runs\exp1\best_model.joblib

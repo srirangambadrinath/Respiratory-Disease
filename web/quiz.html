@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeQuiz • Quiz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="quiz">
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <a href="subjects.html" class="logo">CQ</a>
+                <div class="brand-text">
+                    <h1 id="quizSubject">Quiz</h1>
+                    <p id="progressText" class="muted"></p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="exitBtn" class="btn btn-ghost">Exit</button>
+            </div>
+        </header>
+
+        <main class="container narrow">
+            <section id="quizCard" class="card card-elevated">
+                <div class="question-header">
+                    <div class="pill" id="questionPill">Question</div>
+                </div>
+                <h2 id="questionText" class="question"></h2>
+                <form id="optionsForm" class="options"></form>
+                <div class="actions">
+                    <button id="submitBtn" class="btn btn-primary">Submit</button>
+                    <button id="nextBtn" class="btn btn-secondary" disabled>Next</button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p class="muted">Tip: answers are highlighted after you submit</p>
+        </footer>
+    </div>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeQuiz • Subjects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="subjects">
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <a href="index.html" class="logo">CQ</a>
+                <div class="brand-text">
+                    <h1>Choose a Subject</h1>
+                    <p id="welcomeText" class="muted"></p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="logoutBtn" class="btn btn-ghost">Logout</button>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="grid subjects-grid">
+                <button class="card subject" data-subject="python">
+                    <div class="subject-icon">🐍</div>
+                    <div>
+                        <h3>Python</h3>
+                        <p class="muted">Beginner to intermediate concepts</p>
+                    </div>
+                </button>
+                <button class="card subject" data-subject="java">
+                    <div class="subject-icon">☕</div>
+                    <div>
+                        <h3>Java</h3>
+                        <p class="muted">OOP, syntax, and APIs</p>
+                    </div>
+                </button>
+                <button class="card subject" data-subject="c">
+                    <div class="subject-icon">💻</div>
+                    <div>
+                        <h3>C</h3>
+                        <p class="muted">Pointers, memory, compilation</p>
+                    </div>
+                </button>
+                <button class="card subject" data-subject="ds">
+                    <div class="subject-icon">🧩</div>
+                    <div>
+                        <h3>Data Structures</h3>
+                        <p class="muted">Arrays, trees, graphs</p>
+                    </div>
+                </button>
+                <button class="card subject" data-subject="mixed">
+                    <div class="subject-icon">🎯</div>
+                    <div>
+                        <h3>Mixed</h3>
+                        <p class="muted">Random mix from all subjects</p>
+                    </div>
+                </button>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <a class="link" href="index.html">Back to Login</a>
+        </footer>
+    </div>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeQuiz • Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body data-page="login">
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">
+                <div class="logo">CQ</div>
+                <div class="brand-text">
+                    <h1>CodeQuiz</h1>
+                    <p>Sharpen your coding knowledge</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="container narrow">
+            <section class="card card-elevated">
+                <h2 class="card-title">Welcome back</h2>
+                <p class="muted">Sign in to start a quiz</p>
+                <form id="loginForm" class="form">
+                    <div class="form-row">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Ada Lovelace" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                    </div>
+                    <div class="form-row">
+                        <label for="password">Password</label>
+                        <input id="password" name="password" type="password" placeholder="••••••••" minlength="6" required />
+                    </div>
+                    <button class="btn btn-primary btn-block" type="submit">Continue</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>© <span id="year"></span> CodeQuiz</p>
+        </footer>
+    </div>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>
+
+
+
+
